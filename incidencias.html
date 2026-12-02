@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incidencias · Pádel Residencial Los Pinos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__interior contenedor">
+      <a class="cabecera__marca" href="index.html">Pádel Residencial Los Pinos</a>
+      <nav class="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__enlace" href="index.html">Turnos</a></li>
+          <li><a class="menu__enlace" href="mis-turnos.html">Mis turnos</a></li>
+          <li><a class="menu__enlace" href="normas.html">Normas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <h1>Comunicar una incidencia</h1>
+    <form class="formulario" action="incidencias.html" method="post">
+      <fieldset>
+        <legend>Tipo de incidencia</legend>
+        <label for="incidencia-pista1">Estado de la pista</label>
+        <radio type="radio" name="incidencia" id="incidencia-pista1">
+        <label for="incidencia-pista2">Iluminación</label>
+        <radio type="radio" name="incidencia" id="incidencia-pista2">
+        <label for="incidencia-pista3">Acceso</label>
+        <radio type="radio" name="incidencia" id="incidencia-pista3">
+        <label for="incidencia-pista4">Reservas</label>
+        <radio type="radio" name="incidencia" id="incidencia-pista4">
+      </fieldset>
+      <fieldset>
+        <legend>Pista afectada</legend>
+        <input type="text" name="pista" id="incidencia-pista" required>
+      </fieldset>
+      <fieldset>
+        <legend>Fecha</legend>
+        <input type="date" name="fecha" id="incidencia-fecha" required>
+      </fieldset>
+      <fieldset>
+        <legend>Descripción</legend>
+        <textarea name="descripcion" id="incidencia-descripcion" rows="5" required></textarea>
+      </fieldset>
+      <fieldset>
+        <legend>Correo para la respuesta</legend>
+        <input type="email" name="correo" id="incidencia-correo" required>
+      </fieldset>
+      <fieldset>
+        <legend>Privacidad</legend>
+        <checkbox name="privacidad" id="incidencia-privacidad" required>
+      </fieldset>
+      <button type="submit">Enviar incidencia</button>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <div class="pie__interior contenedor">
+      <address class="pie__datos">
+        Comunidad de Propietarios Residencial Los Pinos · CIF H-00000001<br>
+        Calle de Los Pinos, 36 · 00000 Localidad Ficticia<br>
+        <a href="mailto:administracion@lospinos.example">administracion@lospinos.example</a>
+      </address>
+      <nav aria-label="Legal">
+        <ul class="pie__enlaces">
+          <li><a href="aviso-legal.html">Aviso legal</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="normas.html">Normas de uso</a></li>
+        </ul>
+      </nav>
+      <p class="pie__nota"><small>Proyecto académico ficticio · DIW 0615 · 2.º DAW</small></p>
+    </div>
+    <a href="index.html">click para volver a la página principal</a>
+  </footer>
+</body>
+</html>
